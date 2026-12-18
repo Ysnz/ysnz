@@ -14,10 +14,6 @@ I built the gateway that routes requests across language models and tracks usage
 
 A narration can stop halfway through a chapter and still produce a valid audio file. I built a check that compares audio duration with word count to flag incomplete recordings. I also made sure repeated payment notifications couldn't start the same audiobook job twice.
 
-### [Nori Tales](https://noritales.com/en) · Personal project
-
-I built a multilingual storytelling app for children. It generates book covers, renders Arabic titles and reads stories aloud. [Read the first chapter of *The Little Seed’s Journey*](https://noritales.com/en/books/the-little-seeds-journey-184d2fc2)
-
 ## Tools I use
 
 - **Applications** · Python, Django, FastAPI, TypeScript, Next.js
