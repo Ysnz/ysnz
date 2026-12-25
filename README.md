@@ -17,9 +17,9 @@
 ## About
 
 - 🚀 At **Execution AI**, I lead engineering for CRM automation (**45+ B2B orgs**), document analysis, audiobook production (**100,000+ books**), and corporate compliance portals.
-- 🤖 I build **production AI & agentic workflows** — from multi-provider LLM gateways with tenant metering to an autonomous Sentry-to-PR AI SRE agent (**ViviBookSRE**) and a 7-language storytelling & voice-cloning SaaS (**Nori Tales**).
+- 🤖 I build **production AI & agentic workflows** — from multi-provider LLM gateways with tenant metering to an autonomous Sentry-to-PR AI SRE agent (**ViviBookSRE**) and Gemini/Vertex AI audio pipelines.
 - 💳 I’ve worked extensively on **payments, ERP & compliance** — Stripe & Paddle idempotent webhooks, Xero/Scoro reconciliation, FatturaPro VAT e-invoicing, Shopify Apps, and Hyperledger Fabric.
-- 🧪 I’ve contributed to **6,000+ automated tests** covering duplicate payments, interrupted narration, tenant provisioning, and billing across production systems.
+- 🧪 I’ve contributed to **3,700+ automated tests** covering duplicate payments, interrupted narration, tenant provisioning, and billing across production systems.
 - 🐍 I’ve mentored **500+ learners** in Python, Django, SQL, Git, Docker, and Linux, and advised e-commerce SaaS teams as **Fractional CIO**.
 
 ---
@@ -43,12 +43,7 @@
 - Built an end-to-end Django/PostgreSQL/Celery compliance portal automating Maltese Annual Return & BO filings, live **MBR vs. Inscope AML** reconciliation, autosaved PDF/DOCX/Outlook client packs, and immutable audit trails.
 - Automated dual-channel **Xero** payment reconciliation (real-time Zapier webhook + nightly Celery Beat batch safety net) and nightly **Scoro** invoice pre-sync with HTTP 429 rate-limit protection.
 
-## Independent Products & Technical Advisory
-
-### [Nori Tales](https://noritales.com/) · 7-language AI storytelling & voice cloning *(Co-Founder & Lead Architect)*
-
-- Built a 7-language (TR, EN, ES, DE, FR, PT-BR, AR) AI children's picture-book and narration SaaS on **Django 5.2, Next.js 16, Celery/Redbeat, FFmpeg, Cloudflare R2, and Stripe Checkout**.
-- Engineered a `plan → write → review → repair` AI state machine with per-attempt cost ledger, failover circuit breakers, **zero-retention parent voice cloning**, Generation Lab (A/B testing), offline-first PWA reading, and **~3,600 automated tests**.
+## Technology Advisory
 
 ### [Wisersell](https://wisersell.com/) · Cross-border e-commerce SaaS *(Fractional CIO & Solutions Architect)*
 
@@ -140,7 +135,6 @@
 |---|---|---|
 | **Execution AI** · 2025–present | Senior AI & Full-Stack Engineer | Svolgo AI (45+ tenants), ViviBook (100K+ books) + ViviBookSRE autonomous agent, CLA Malta compliance portal; 3,500+ automated tests. |
 | **Wisersell** · 2023–2026 | Fractional CIO & Solutions Architect | Cloud & AI architecture for a cross-border commerce platform handling **100,000+ orders/month** across 100+ orgs; carrier-auditing AI service & Shopify/ERP apps. |
-| **Nori Tales** · 2026 | Co-Founder & Lead Architect | 7-language AI storytelling & zero-retention voice-cloning SaaS with deterministic state machine, cost ledger, and **~3,600 tests**. |
 | **TrustMeUp** · 2023–2025 | Senior Backend Engineer | Django REST/GraphQL APIs, Hyperledger Fabric, Stripe, FatturaPro VAT e-invoicing, Remix Shopify App, and CFIAI prototype (430+ PRs). |
 | **Nioya** · 2021–2023 | Backend Developer | Backend services for LLM fine-tuning on ML Hub; mobile API and dashboard for **1,000+ users** across three countries. |
 | **Moodus** · 2021 | Backend Developer | Integrated online payments and resolved transaction errors on a donation platform. |
