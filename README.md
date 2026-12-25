@@ -136,8 +136,8 @@
 | **Execution AI** · 2025–present | Senior AI & Full-Stack Engineer | Svolgo AI (45+ tenants), ViviBook (100K+ books) + ViviBookSRE autonomous agent, CLA Malta compliance portal; 3,500+ automated tests. |
 | **Wisersell** · 2023–2026 | Fractional CIO & Solutions Architect | Cloud & AI architecture for a cross-border commerce platform handling **100,000+ orders/month** across 100+ orgs; carrier-auditing AI service & Shopify/ERP apps. |
 | **TrustMeUp** · 2023–2025 | Senior Backend Engineer | Django REST/GraphQL APIs, Hyperledger Fabric, Stripe, FatturaPro VAT e-invoicing, Remix Shopify App, and CFIAI prototype (430+ PRs). |
-| **Nioya** · 2021–2023 | Backend Developer | Backend services for LLM fine-tuning on ML Hub; mobile API and dashboard for **1,000+ users** across three countries. |
-| **Moodus** · 2021 | Backend Developer | Integrated online payments and resolved transaction errors on a donation platform. |
+| **NioyaTech** · 2021–2023 | Backend Developer | Backend, model serving & Stripe billing for **AIMPED** (**100+ AI/ML models**); mobile API & Django dashboard for the **EU-funded Welcome App** across 3 European municipalities (**1,000+ users**). |
+| **Moodus** · 2021 | Backend Developer | Built the **online donation module** and resolved payment transaction errors for Moodus's European digital fundraising platform. |
 | **Nexi** · 2020–2021 | Software Developer | Built APIs and a dashboard to sync inventory and **50,000+ orders per month** across sales channels. |
 | **Online Edu** · 2019–2020 | Programming Mentor | Taught Python, Django, SQL, Git, Docker and Linux to **500+ learners** through hands-on projects. |
 | **TN Group** · 2008–2019 | Operations Manager | Led operations planning and used SQL to prepare management reports over a 10+ year tenure. |
